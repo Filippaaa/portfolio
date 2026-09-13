@@ -23,17 +23,17 @@ function Home() {
                 <p className="-mt-1">Last updated: September 5, 2026</p>
             </section>
 
-            <section className="mt-2 mb-0">
+            <section className="mt-6 mb-0">
                 <p className="m-0 text-black leading-snug">
                     I am currently pursuing my Bachelor’s in Computer Science at ETH Zürich.
                 </p>
 
                 <p className="m-0 text-black leading-snug">
-                    I’m interested in both technology and research. I love working on anything that seems meaningful, interesting, or exciting.
+                    I’m interested in both technology and research. I love working on projects and learning new technologies."
                 </p>
 
                 <p className="m-0 text-black leading-snug">
-                    I'm fond of driven people who have a vision for what they want to create.
+                    I'm fond of driven people who are excited about what they are building.
                 </p>
             </section>
 
@@ -49,6 +49,7 @@ function Home() {
 
                     <span className="text-black">, or elsewhere: </span>
 
+                    {/*
                     <a
                         href="https://www.linkedin.com/in/filippasteiner"
                         target="_blank"
@@ -59,6 +60,7 @@ function Home() {
                     </a>
 
                     <span>, </span>
+                    */}
 
                     <a
                         href="https://github.com/Filippaaa.git"
@@ -72,8 +74,9 @@ function Home() {
                     <span className="text-black">.</span>
                 </p>
             </section>
-
-            <section className="mt-4 mb-2">
+            
+            <section className="mt-6">
+            <section className="mb-2">
                 <h4 className="section-title">Projects</h4>
 
                 <div>
@@ -84,7 +87,7 @@ function Home() {
                         <span>2025</span>
                         <span>fastily</span>
                         <span>iOS App</span>
-                       <LinkSimple size={14} weight="regular" />
+                       <LinkSimple size={14} weight="regular" color="black"/>
                     </Link>
 
                     <Link
@@ -94,7 +97,7 @@ function Home() {
                         <span>2025</span>
                         <span>exercly</span>
                         <span>Web App</span>
-                       <LinkSimple size={14} weight="regular" />
+                       <LinkSimple size={14} weight="regular" color="black" />
                     </Link>
 
                     <Link
@@ -104,7 +107,7 @@ function Home() {
                         <span>2023</span>
                         <span>foodilicous</span>
                         <span>iOS App</span>
-                       <LinkSimple size={14} weight="regular" />
+                       <LinkSimple size={14} weight="regular" color="black" />
                     </Link>
 
                     <Link
@@ -114,7 +117,7 @@ function Home() {
                         <span>2023</span>
                         <span>Verbb</span>
                         <span>iOS App</span>
-                        <LinkSimple size={14} weight="regular" />
+                        <LinkSimple size={14} weight="regular" color="black" />
                     </Link>
                 </div>
             </section>
@@ -131,7 +134,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
 
@@ -144,7 +147,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
 
@@ -157,7 +160,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
             </section>
@@ -174,7 +177,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
 
@@ -187,7 +190,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
 
@@ -200,7 +203,7 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
 
@@ -213,9 +216,10 @@ function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} />
+                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
                     </a>
                 </div>
+            </section>
             </section>
 
             <img

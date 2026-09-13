@@ -29,7 +29,7 @@ function Home() {
                 </p>
 
                 <p className="m-0 text-black leading-snug">
-                    I’m interested in both technology and research. I love working on projects and learning new technologies."
+                    I’m interested in both technology and research. I love working on projects and learning new technologies.
                 </p>
 
                 <p className="m-0 text-black leading-snug">

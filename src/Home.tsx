@@ -223,7 +223,7 @@ function Home() {
             </section>
 
             <img
-                className="portrait mt-4 mb-2"
+                className="portrait mt-5 mb-2"
                 src={portrait}
                 alt="Filippa Steiner"
             />

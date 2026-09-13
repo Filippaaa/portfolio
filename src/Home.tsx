@@ -23,16 +23,16 @@ function Home() {
                 <p className="-mt-1">Last updated: September 5, 2026</p>
             </section>
 
-            <section className="mt-6 mb-0">
-                <p className="m-0 text-black leading-snug">
+            <section className="mt-5">
+                <p className="my-0 text-black leading-snug">
                     I am currently pursuing my Bachelor’s in Computer Science at ETH Zürich.
                 </p>
 
-                <p className="m-0 text-black leading-snug">
+                <p className="my-0 text-black leading-snug">
                     I’m interested in both technology and research. I love working on projects and learning new technologies.
                 </p>
 
-                <p className="m-0 text-black leading-snug">
+                <p className="my-0 text-black leading-snug">
                     I'm fond of driven people who are excited about what they are building.
                 </p>
             </section>

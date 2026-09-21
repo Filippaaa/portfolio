@@ -82,7 +82,7 @@ function Home() {
                 <div>
                     <Link
                         to="/fastily"
-                        className="grid grid-cols-[80px_200px_1fr_auto]"
+                        className="grid grid-cols-[80px_170px_1fr_auto]"
                     >
                         <span>2025</span>
                         <span>fastily</span>
@@ -92,7 +92,7 @@ function Home() {
 
                     <Link
                         to="/exercly"
-                        className="grid grid-cols-[80px_200px_1fr_auto]"
+                        className="grid grid-cols-[80px_170px_1fr_auto]"
                     >
                         <span>2025</span>
                         <span>exercly</span>
@@ -102,7 +102,7 @@ function Home() {
 
                     <Link
                         to="/foodilicous"
-                        className="grid grid-cols-[80px_200px_1fr_auto]"
+                        className="grid grid-cols-[80px_170px_1fr_auto]"
                     >
                         <span>2023</span>
                         <span>foodilicous</span>
@@ -112,7 +112,7 @@ function Home() {
 
                     <Link
                         to="/verbb"
-                        className="grid grid-cols-[80px_200px_1fr_auto]"
+                        className="grid grid-cols-[80px_170px_1fr_auto]"
                     >
                         <span>2023</span>
                         <span>Verbb</span>
@@ -125,20 +125,7 @@ function Home() {
             <section className="mt-4 mb-2">
                 <h4 className="section-title">Student Associations</h4>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
-                    <span>2026</span>
-                    <span>ETH Entrepreneur Club</span>
-                    <span>Incoming Member</span>
-                    <a
-                        href="https://www.entrepreneur-club.org/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <SquareArrowOutUpRight size={14} strokeWidth={1.5} color="black" />
-                    </a>
-                </div>
-
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2026</span>
                     <span>NSVZ</span>
                     <span>Founder</span>
@@ -151,7 +138,7 @@ function Home() {
                     </a>
                 </div>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2026</span>
                     <span>ESN</span>
                     <span>Member of the Finance Committee</span>
@@ -168,7 +155,7 @@ function Home() {
             <section className="mt-4 mb-2">
                 <h4 className="section-title">Education</h4>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2027</span>
                     <span>LTH</span>
                     <span>Exchange Semester</span>
@@ -181,7 +168,7 @@ function Home() {
                     </a>
                 </div>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2024</span>
                     <span>ETH Zürich</span>
                     <span>BSc in Computer Science</span>
@@ -194,7 +181,7 @@ function Home() {
                     </a>
                 </div>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2020</span>
                     <span>I.E.S Victoria Kent</span>
                     <span>Study Year Abroad</span>
@@ -207,7 +194,7 @@ function Home() {
                     </a>
                 </div>
 
-                <div className="grid grid-cols-[80px_200px_1fr_auto]">
+                <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2018</span>
                     <span>KSZ</span>
                     <span>Swiss Matura</span>

@@ -5,6 +5,7 @@ import BuildInfo from './components/PlusInfo.tsx'
 import { SquareArrowOutUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { LinkSimple } from "@phosphor-icons/react";
+import internalLink from './assets/icons/internal-link.svg';
 
 function Home() {
     const [buildInfoOpen, setBuildInfoOpen] = useState(false)
@@ -87,7 +88,7 @@ function Home() {
                         <span>2025</span>
                         <span>fastily</span>
                         <span>iOS App</span>
-                       <LinkSimple size={14} weight="regular" color="black"/>
+                       <img src={internalLink} alt="Internal link" width={22} height={22}/>
                     </Link>
 
                     <Link
@@ -97,7 +98,7 @@ function Home() {
                         <span>2025</span>
                         <span>exercly</span>
                         <span>Web App</span>
-                       <LinkSimple size={14} weight="regular" color="black" />
+                        <img src={internalLink} alt="Internal link" width={22} height={22}/>
                     </Link>
 
                     <Link
@@ -107,7 +108,7 @@ function Home() {
                         <span>2023</span>
                         <span>foodilicous</span>
                         <span>iOS App</span>
-                       <LinkSimple size={14} weight="regular" color="black" />
+                        <img src={internalLink} alt="Internal link" width={22} height={22}/>
                     </Link>
 
                     <Link
@@ -117,7 +118,7 @@ function Home() {
                         <span>2023</span>
                         <span>Verbb</span>
                         <span>iOS App</span>
-                        <LinkSimple size={14} weight="regular" color="black" />
+                         <img src={internalLink} alt="Internal link" width={22} height={22}/>
                     </Link>
                 </div>
             </section>
@@ -141,7 +142,7 @@ function Home() {
                 <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2026</span>
                     <span>ESN</span>
-                    <span>Finance Committee Member</span>
+                    <span>Finance Committee Membxcer</span>
                     <a
                         href="https://zurich.esn.ch/w/team"
                         target="_blank"

@@ -1,10 +1,9 @@
 import './App.css'
 import portrait from './assets/portrait.jpg'
 import { useState } from 'react'
-import BuildInfo from './components/PlusInfo.tsx'
+import BuildInfo from './components/BuildInfo.tsx'
 import { SquareArrowOutUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { LinkSimple } from "@phosphor-icons/react";
 import internalLink from './assets/icons/internal-link.svg';
 
 function Home() {
@@ -21,7 +20,7 @@ function Home() {
                 </div>
 
                 <p className="my-0">Zurich, Switzerland</p>
-                <p className="-mt-1">Last updated: September 5, 2026</p>
+                <p className="-mt-1">Last updated: September 21, 2026</p>
             </section>
 
             <section className="mt-5">

@@ -141,7 +141,7 @@ function Home() {
                 <div className="grid grid-cols-[80px_170px_1fr_auto]">
                     <span>2026</span>
                     <span>ESN</span>
-                    <span>Member of the Finance Committee</span>
+                    <span>Finance Committee Member</span>
                     <a
                         href="https://zurich.esn.ch/w/team"
                         target="_blank"

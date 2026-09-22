@@ -105,7 +105,7 @@ body {
 
   margin-top: 100px;
   margin-right: auto;
-  margin-bottom: 20px;
+  margin-bottom: 50px;
   margin-left: auto;
 
   max-width: 100%;
@@ -246,6 +246,7 @@ code {
    color: black;
    font-weight: 700;
    font-size: 24px;
+   margin-bottom: 10px;
 }
 
 .back-link {
@@ -257,7 +258,7 @@ code {
 }
 
 .project-info {
-  margin: 8px 0;
+  margin-bottom: 24px;
 }
 
 .info-row {
@@ -276,10 +277,13 @@ code {
   font-weight: 600;
 }
 
-.project-gallery {
+.project-gallery.two-columns {
   columns: 2;
   column-gap: 16px;
-  margin: 16px 0;
+}
+
+.project-gallery.one-column {
+  columns: 1;
 }
 
 .project-gallery img,
@@ -290,6 +294,13 @@ code {
   break-inside: avoid;
   border: 1px solid #e5e7eb;
 }
+
+.project-gallery img:last-child,
+.project-gallery video:last-child {
+  margin-bottom: 0;
+}
+
+
 
 /* =========================
    Center

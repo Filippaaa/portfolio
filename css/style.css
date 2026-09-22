@@ -1,6 +1,4 @@
-
 /* Loop video */
-
 .loop-video {
   position: relative;
   margin-bottom: 1rem;
@@ -52,8 +50,8 @@
 ========================= */
 
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
+  --text: black;
+  --text-h: black;
   --bg: #fff;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
@@ -125,11 +123,6 @@ p {
 span {
   font-size: 14px;
   color: black;
-}
-
-.page-title {
-  color: black;
-  font-weight: 700;
 }
 
 .section-title {
@@ -243,6 +236,12 @@ code {
 /* =========================
    Project pages
 ========================= */
+
+.project-title {
+   color: black;
+   font-weight: 700;
+   font-size: 24px;
+}
 
 .back-link {
   position: absolute;
@@ -365,10 +364,13 @@ code {
   width: 18px;
 }
 
+
+
 /* =========================
    Responsive layout
 ========================= */
 
+/*
 @media (max-width: 1024px) {
   #next-steps {
     flex-direction: column;
@@ -399,45 +401,4 @@ code {
     justify-content: center;
   }
 }
-
-/* =========================
-   Spacer
-========================= */
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-}
-
-@media (max-width: 1024px) {
-  #spacer {
-    height: 48px;
-  }
-}
-
-/* =========================
-   Ticks
-========================= */
-
-.ticks {
-  position: relative;
-  width: 100%;
-}
-
-.ticks::before,
-.ticks::after {
-  content: "";
-  position: absolute;
-  top: -4.5px;
-  border: 5px solid transparent;
-}
-
-.ticks::before {
-  left: 0;
-  border-left-color: var(--border);
-}
-
-.ticks::after {
-  right: 0;
-  border-right-color: var(--border);
-}
+*/

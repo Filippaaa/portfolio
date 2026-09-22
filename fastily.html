@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,17 +14,8 @@
 
     <!-- Back button -->
     <a href="index.html" class="back-link" aria-label="Back to home">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="m12 19-7-7 7-7" />
         <path d="M19 12H5" />
       </svg>
@@ -57,38 +49,80 @@
     <!-- Project media -->
     <div class="project-gallery">
 
-      <img
-        src="assets/fastily/Logo.png"
-        alt="Fastily logo"
-      >
+      <img src="assets/fastily/Logo.png" alt="Fastily logo">
 
-      <video autoplay muted loop playsinline>
+     <!-- <video autoplay muted loop playsinline>
         <source src="assets/fastily/Video_2.mov" type="video/quicktime">
       </video>
+      -->
 
-      <img
-        src="assets/fastily/Image_Stats.jpg"
-        alt="Fastily statistics"
-      >
-
-      <video autoplay muted loop playsinline>
-        <source src="assets/fastily/Video_1.mov" type="video/quicktime">
+      <div class="loop-video">
+        <video 
+        id="portfolio-video" 
+        src="assets/fastily/Video_2.mov" 
+        autoplay 
+        loop 
+        muted 
+        playsinline
+        >
       </video>
 
-      <img
-        src="assets/fastily/Image_Wins.jpg"
-        alt="Fastily wins"
-      >
+        <button 
+        id="play-button" 
+        class="play-button hidden" 
+        aria-label="Play video">
+          <svg 
+          xmlns="http://www.w3.org/2000/svg" 
+          width="30" 
+          height="30" 
+          viewBox="0 0 24 24" 
+          fill="white" 
+          stroke="white"
+          stroke-width="1.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </button>
+      </div>
 
-      <img
-        src="assets/fastily/Image_Streaks.jpg"
-        alt="Fastily streaks"
-      >
+      <img src="assets/fastily/Image_Stats.jpg" alt="Fastily statistics">
 
-      <img
-        src="assets/fastily/Image_Notifications.jpg"
-        alt="Fastily notifications"
-      >
+      <div class="loop-video">
+        <video 
+        id="portfolio-video" 
+        src="assets/fastily/Video_1.mov" 
+        autoplay 
+        loop 
+        muted 
+        playsinline
+        >
+      </video>
+
+        <button 
+        id="play-button" 
+        class="play-button hidden" 
+        aria-label="Play video">
+          <svg 
+          xmlns="http://www.w3.org/2000/svg" 
+          width="30" 
+          height="30" 
+          viewBox="0 0 24 24" 
+          fill="white" 
+          stroke="white"
+          stroke-width="1.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </button>
+      </div>
+
+      <img src="assets/fastily/Image_Wins.jpg" alt="Fastily wins">
+
+      <img src="assets/fastily/Image_Streaks.jpg" alt="Fastily streaks">
+
+      <img src="assets/fastily/Image_Notifications.jpg" alt="Fastily notifications">
 
     </div>
 
@@ -96,4 +130,5 @@
 
   <script src="js/script.js"></script>
 </body>
+
 </html>

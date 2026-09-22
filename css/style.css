@@ -1,3 +1,42 @@
+
+/* Loop video */
+
+.loop-video {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.loop-video video {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  border: 1px solid #f3f4f6;
+  cursor: pointer;
+}
+
+.play-button {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.play-button svg {
+  opacity: 0.9;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Icon */
+
 .external-link-icon {
   width: 14px;
   height: 14px;
@@ -203,12 +242,6 @@ code {
 /* =========================
    Project pages
 ========================= */
-
-.project-page {
-  position: relative;
-  margin-top: 100px;
-  margin-bottom: 20px;
-}
 
 .back-link {
   position: absolute;

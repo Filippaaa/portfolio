@@ -101,11 +101,15 @@ body {
 
 .page-container {
   position: relative;
-  width: 700px;
+  width: 750px;
+
+  margin-top: 100px;
+  margin-right: auto;
+  margin-bottom: 5px;
+  margin-left: auto;
+
   max-width: 100%;
   min-height: 100svh;
-  margin: 0 auto;
-  padding: 0 20px;
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -245,9 +249,10 @@ code {
 
 .back-link {
   position: absolute;
-  left: -20px;
-  top: 20px;
+  left: -44px;
+  top: 3px;
   color: inherit;
+  color: black;
 }
 
 .project-info {

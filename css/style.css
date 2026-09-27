@@ -1,3 +1,56 @@
+/*Plus button*/
+#build-info {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Text */
+#build-info-text {
+  width: 300px;
+
+  text-align: right;
+  font-size: 14px;
+
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+
+  transition:
+    max-height 300ms ease-in-out,
+    opacity 300ms ease-in-out;
+
+  margin-bottom: 8px;
+}
+
+/* When open */
+#build-info.open #build-info-text {
+  max-height: 200px;
+  opacity: 1;
+}
+
+/* Button */
+#plus-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* Icon */
+#plus-button i {
+  font-size: 16px;
+}
+
 /* Loop video */
 .loop-video {
   position: relative;

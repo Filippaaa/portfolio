@@ -155,13 +155,13 @@ body {
 .page-container {
   position: relative;
   width: 750px;
-
-  margin-top: 100px;
-  margin-right: auto;
-  margin-bottom: 50px;
-  margin-left: auto;
-
   max-width: 100%;
+  box-sizing: border-box;
+
+  padding-inline: clamp(16px, 4vw, 24px);
+
+  margin: 100px auto 50px;
+
   min-height: 100svh;
   text-align: left;
   display: flex;

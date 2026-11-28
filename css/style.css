@@ -310,6 +310,16 @@ code {
   color: black;
 }
 
+@media (max-width: 1024px) {
+  .back-link {
+    position: static;
+    display: flex;
+    align-items: left;
+    width: fit-content;
+    margin-bottom: 16px;
+  }
+}
+
 .project-info {
   margin-bottom: 24px;
 }

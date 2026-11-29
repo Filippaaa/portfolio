@@ -30,13 +30,29 @@ function setLanguage(lang) {
   if (translation[lang]) {
     localStorage.setItem('lang', lang);
     initTranslations();
+    updateLanguageButtonStyles(lang);
   } else {
     console.warn(`Language ${lang} not found`);
   }
 }
 
+function updateLanguageButtonStyles(lang) {
+  document.querySelectorAll('button[onClick*="setLanguage"]').forEach(btn => {
+    btn.classList.remove('underline');
+    if (btn.textContent.trim() === lang) {
+      btn.classList.add('underline');
+    }
+  });
+}
+
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initTranslations);
+  document.addEventListener('DOMContentLoaded', () => {
+    initTranslations();
+    const lang = localStorage.getItem('lang') || 'en';
+    updateLanguageButtonStyles(lang);
+  });
 } else {
   initTranslations();
+  const lang = localStorage.getItem('lang') || 'en';
+  updateLanguageButtonStyles(lang);
 }

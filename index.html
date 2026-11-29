@@ -21,6 +21,8 @@
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 
+
+
 <body>
 
   <main class="page-container">
@@ -33,9 +35,9 @@
         </h1>
 
         <div>
-          <button class="text-xs" onClick="changeLanguage('en')">en</button>
-          <button class="text-xs" onClick="changeLanguage('de')">de</button>
-          <button class="text-xs" onClick="changeLanguage('sv')">sv</button>
+          <button class="text-xs" onClick="setLanguage('en')">en</button>
+          <button class="text-xs" onClick="setLanguage('de')">de</button>
+          <button class="text-xs" onClick="setLanguage('sv')">sv</button>
         </div>
       </div>
 
@@ -267,6 +269,8 @@
     </button>
 
   </div>
+  <script src="translation.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/script.js"></script>
 
 </body>

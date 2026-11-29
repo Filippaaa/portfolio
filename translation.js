@@ -25,7 +25,7 @@ const translation = {
         "about-second-line": "I’m interested in both technology and research. I love working on projects and learning new technologies.",
         "about-third-line": "I'm fond of driven people who are excited about what they are building.",
         "you-can-reach-me-via": "You can reach me via",
-        "or-elsewhere": "or elsewhere"
+        "or-elsewhere": ", or elsewhere:"
     }, 
     de: {
         "fastily-about": "Eine iOS-App, mit der Benutzer ihre Fasten verfolgen und Einblicke in ihre Fastengewohnheiten erhalten können.",
@@ -53,7 +53,7 @@ const translation = {
         "about-second-line": "Ich interessiere mich für Technologie und Forschung. Ich liebe es, an Projekten zu arbeiten und neue Technologien zu erlernen.",
         "about-third-line": "Ich mag ehrgeizige Menschen, die begeistert von dem sind, was sie aufbauen.",
         "you-can-reach-me-via": "Du kannst mich erreichen unter",
-        "or-elsewhere": "oder anderswo"
+        "or-elsewhere": ", oder anderswo:"
     },
     sv: {
         "fastily-about": "En iOS-app som låter användare spåra sina fasterdagar och få insikter om deras fastvanor.",
@@ -81,6 +81,6 @@ const translation = {
         "about-second-line": "Jag är intresserad av både teknik och forskning. Jag älskar att arbeta med projekt och lära mig nya teknologier.",
         "about-third-line": "Jag gillar ambitiösa människor som är entusiastiska över vad de bygger.",
         "you-can-reach-me-via": "Du kan nå mig via",
-        "or-elsewhere": "eller någonstans"
+        "or-elsewhere": ", eller någonstans:"
     }
 }

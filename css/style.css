@@ -173,20 +173,21 @@ body {
 ========================= */
 
 p {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   margin: 0;
 }
 
 span {
-  font-size: 14px;
+  font-size: 16px;
   color: black;
 }
 
 .section-title {
   color: black;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
+  margin-bottom: 8px;
 }
 
 .underline {
@@ -336,7 +337,7 @@ code {
 }
 
 .info-row h5 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 

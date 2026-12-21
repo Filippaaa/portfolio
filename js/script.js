@@ -1,19 +1,21 @@
-const video = document.querySelector("#portfolio-video");
-const playButton = document.querySelector("#play-button");
+/* Loop videos */
+document.querySelectorAll(".loop-video").forEach(container => {
+  const video = container.querySelector("video");
+  const playButton = container.querySelector(".play-button");
 
-function toggleVideo() {
-  if (video.paused) {
-    video.play();
-    playButton.classList.add("hidden");
-  } else {
-    video.pause();
-    playButton.classList.remove("hidden");
+  function toggleVideo() {
+    if (video.paused) {
+      video.play();
+      playButton.classList.add("hidden");
+    } else {
+      video.pause();
+      playButton.classList.remove("hidden");
+    }
   }
-}
 
-video.addEventListener("click", toggleVideo);
-
-playButton.addEventListener("click", toggleVideo);
+  video.addEventListener("click", toggleVideo);
+  playButton.addEventListener("click", toggleVideo);
+});
 
 
 /* Plus Button */
@@ -21,7 +23,7 @@ const buildInfo = document.getElementById("build-info");
 const plusButton = document.getElementById("plus-button");
 const plusIcon = document.getElementById("plus-icon");
 
-let open = false
+let open = false;
 
 plusButton.addEventListener("click", () => {
   open = !open;

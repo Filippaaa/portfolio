@@ -55,8 +55,6 @@
 .loop-video {
   position: relative;
   margin-bottom: 1rem;
-  border-radius: 12px;
-  overflow: hidden;
 }
 
 .loop-video video {
@@ -64,13 +62,13 @@
   width: 100%;
   margin-bottom: 1rem;
   border: 1px solid #f3f4f6;
-  border-radius: 4px;
   cursor: pointer;
 }
 
 .play-button {
   position: absolute;
-  inset: 0;
+  top: 12px;
+  left: 12px;
 
   display: flex;
   align-items: center;
@@ -78,11 +76,39 @@
 
   border: none;
   background: transparent;
+  border-radius: 8px;
   cursor: pointer;
 }
 
 .play-button svg {
-  opacity: 0.9;
+  width: 30px;
+  height: 30px;
+  fill: black;
+  stroke: black;
+  opacity: 1;
+}
+
+.pause-button {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pause-button svg {
+  width: 30px;
+  height: 30px;
+  fill: black;
+  stroke: black;
+  opacity: 1;
 }
 
 .hidden {
@@ -190,7 +216,7 @@ span {
   color: black;
   font-size: 16px;
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: 8px
 }
 
 .underline {

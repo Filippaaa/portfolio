@@ -54,7 +54,6 @@
 /* Loop video */
 .loop-video {
   position: relative;
-  margin-bottom: 1rem;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -62,7 +61,7 @@
 .loop-video video {
   display: block;
   width: 100%;
-  margin-bottom: 1rem;
+  margin-bottom: 0;
   border: 1px solid #f3f4f6;
   border-radius: 4px;
   cursor: pointer;

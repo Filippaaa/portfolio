@@ -1,19 +1,46 @@
-const video = document.querySelector("#portfolio-video");
-const playButton = document.querySelector("#play-button");
+/* Loop videos */
+document.querySelectorAll(".loop-video").forEach(container => {
+  const video = container.querySelector("video");
+  const playButton = container.querySelector(".play-button");
+  const pauseButton = container.querySelector(".pause-button");
 
-function toggleVideo() {
-  if (video.paused) {
-    video.play();
-    playButton.classList.add("hidden");
-  } else {
-    video.pause();
-    playButton.classList.remove("hidden");
+  function updateButtonState() {
+    if (video.paused) {
+      playButton.classList.add("hidden");
+      pauseButton.classList.remove("hidden");
+    } else {
+      playButton.classList.add("hidden");
+      pauseButton.classList.add("hidden");
+    }
   }
-}
 
-video.addEventListener("click", toggleVideo);
+  function toggleVideo() {
+    if (video.paused) {
+      video.play();
+    } else {
+      video.pause();
+    }
+    updateButtonState();
+  }
 
-playButton.addEventListener("click", toggleVideo);
+  video.addEventListener("click", toggleVideo);
+  playButton.addEventListener("click", toggleVideo);
+  pauseButton.addEventListener("click", toggleVideo);
+  video.addEventListener("play", updateButtonState);
+  video.addEventListener("pause", updateButtonState);
+
+  container.addEventListener("mouseenter", () => {
+    if (!video.paused) {
+      playButton.classList.remove("hidden");
+    }
+  });
+
+  container.addEventListener("mouseleave", () => {
+    playButton.classList.add("hidden");
+  });
+
+  updateButtonState();
+});
 
 
 /* Plus Button */
@@ -21,7 +48,7 @@ const buildInfo = document.getElementById("build-info");
 const plusButton = document.getElementById("plus-button");
 const plusIcon = document.getElementById("plus-icon");
 
-let open = false
+let open = false;
 
 plusButton.addEventListener("click", () => {
   open = !open;

@@ -28,20 +28,20 @@
     <section class="project-info">
 
       <div class="info-row">
-        <h5>About:</h5>
-        <p>
+        <h5 data-i18n="about">About:</h5>
+        <p data-i18n="fastily-about">
           An iOS app that lets users track their fasts and gain insights
           into their fasting habits.
         </p>
       </div>
 
       <div class="info-row">
-        <h5>Technologies:</h5>
+        <h5 data-i18n="technologies">Technologies:</h5>
         <p>Swift, SwiftUI, Firebase</p>
       </div>
 
       <div class="info-row">
-        <h5>Timeline:</h5>
+        <h5 data-i18n="timeline">Timeline:</h5>
         <p>2025–2026</p>
       </div>
 
@@ -67,21 +67,37 @@
         >
       </video>
 
-        <button 
-        id="play-button" 
-        class="play-button hidden" 
+        <button
+        class="play-button hidden"
         aria-label="Play video">
-          <svg 
-          xmlns="http://www.w3.org/2000/svg" 
-          width="30" 
-          height="30" 
-          viewBox="0 0 24 24" 
-          fill="white" 
+          <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="white"
           stroke="white"
-          stroke-width="1.5" 
-          stroke-linecap="round" 
+          stroke-width="1.5"
+          stroke-linecap="round"
           stroke-linejoin="round">
             <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </button>
+        <button
+        class="pause-button hidden"
+        aria-label="Pause video">
+          <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="black"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+            <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="4" height="16" rx="1"></rect>
           </svg>
         </button>
       </div>
@@ -90,8 +106,7 @@
 
       <div class="loop-video rounded">
         <video 
-        id="portfolio-video" 
-        src="/assets/fastily/Video_1.mov"
+        src="/assets/fastily/Video_1.mov" 
         autoplay 
         loop 
         muted 
@@ -99,21 +114,37 @@
         >
       </video>
 
-        <button 
-        id="play-button" 
-        class="play-button hidden" 
+        <button
+        class="play-button hidden"
         aria-label="Play video">
-          <svg 
-          xmlns="http://www.w3.org/2000/svg" 
-          width="30" 
-          height="30" 
-          viewBox="0 0 24 24" 
-          fill="white" 
+          <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="white"
           stroke="white"
-          stroke-width="1.5" 
-          stroke-linecap="round" 
+          stroke-width="1.5"
+          stroke-linecap="round"
           stroke-linejoin="round">
             <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </button>
+        <button
+        class="pause-button hidden"
+        aria-label="Pause video">
+          <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="black"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+            <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="4" height="16" rx="1"></rect>
           </svg>
         </button>
       </div>
@@ -139,7 +170,9 @@
     </div>
   </main>
 
-  <script src="js/script.js"></script>
+  <script src="/translation.js"></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/script.js"></script>
 </body>
 
 </html>

@@ -68,7 +68,8 @@
 
 .play-button {
   position: absolute;
-  inset: 0;
+  top: 12px;
+  left: 12px;
 
   display: flex;
   align-items: center;
@@ -76,11 +77,39 @@
 
   border: none;
   background: transparent;
+  border-radius: 8px;
   cursor: pointer;
 }
 
 .play-button svg {
-  opacity: 0.9;
+  width: 30px;
+  height: 30px;
+  fill: black;
+  stroke: black;
+  opacity: 1;
+}
+
+.pause-button {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pause-button svg {
+  width: 30px;
+  height: 30px;
+  fill: black;
+  stroke: black;
+  opacity: 1;
 }
 
 .hidden {

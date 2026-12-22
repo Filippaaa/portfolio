@@ -29,20 +29,20 @@
       <section class="project-info">
 
         <div class="info-row">
-          <h5>About:</h5>
-          <p>
+          <h5 data-i18n="about">About:</h5>
+          <p data-i18n="verbb-about">
             An iOS app for learning Spanish verbs and practicing their
             conjugation.
           </p>
         </div>
 
         <div class="info-row">
-          <h5>Technologies:</h5>
+          <h5 data-i18n="technologies">Technologies:</h5>
           <p>Swift, SwiftUI, Firebase</p>
         </div>
 
         <div class="info-row">
-          <h5>Timeline:</h5>
+          <h5 data-i18n="timeline">Timeline:</h5>
           <p>2023–2024</p>
         </div>
 
@@ -63,10 +63,16 @@
         >
 
         <div class="loop-video">
-          <video id="portfolio-video" src="/assets/Verbb/TranslateModeDemo.mov" autoplay loop muted playsinline>
+          <video 
+          src="/assets/Verbb/TranslateModeDemo.mov" 
+          autoplay 
+          loop 
+          muted 
+          playsinline
+          >
           </video>
 
-          <button id="play-button" class="play-button hidden" aria-label="Play video">
+          <button class="play-button hidden" aria-label="Play video">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"
               stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="6 3 20 12 6 21 6 3"></polygon>
@@ -75,10 +81,19 @@
         </div>
         
         <div class="loop-video">
-          <video id="portfolio-video" src="/assets/Verbb/StructuredModeDemo.mov" autoplay loop muted playsinline>
+          <video 
+          src="/assets/Verbb/StructuredModeDemo.mov" 
+          autoplay 
+          loop 
+          muted 
+          playsinline
+          >
           </video>
 
-          <button id="play-button" class="play-button hidden" aria-label="Play video">
+          <button 
+          class="play-button hidden" 
+          aria-label="Play video"
+          >
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"
               stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="6 3 20 12 6 21 6 3"></polygon>
@@ -99,10 +114,10 @@
         >
 
         <div class="loop-video">
-          <video id="portfolio-video" src="/assets/Verbb/ShuffleModeDemo.mov" autoplay loop muted playsinline>
+          <video src="/assets/Verbb/ShuffleModeDemo.mov" autoplay loop muted playsinline>
           </video>
 
-          <button id="play-button" class="play-button hidden" aria-label="Play video">
+          <button class="play-button hidden" aria-label="Play video">
             <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"
               stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="6 3 20 12 6 21 6 3"></polygon>
@@ -115,7 +130,9 @@
     </main>
   </div>
 
-  <script src="js/script.js"></script>
+  <script src="/translation.js"></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/script.js"></script>
 </body>
 
 </html>

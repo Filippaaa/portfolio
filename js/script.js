@@ -2,19 +2,42 @@
 document.querySelectorAll(".loop-video").forEach(container => {
   const video = container.querySelector("video");
   const playButton = container.querySelector(".play-button");
+  const pauseButton = container.querySelector(".pause-button");
+
+  function updateButtonState() {
+    if (video.paused) {
+      playButton.classList.add("hidden");
+      pauseButton.classList.remove("hidden");
+    } else {
+      playButton.classList.add("hidden");
+      pauseButton.classList.add("hidden");
+    }
+  }
 
   function toggleVideo() {
     if (video.paused) {
       video.play();
-      playButton.classList.add("hidden");
     } else {
       video.pause();
-      playButton.classList.remove("hidden");
     }
+    updateButtonState();
   }
 
   video.addEventListener("click", toggleVideo);
   playButton.addEventListener("click", toggleVideo);
+  pauseButton.addEventListener("click", toggleVideo);
+
+  container.addEventListener("mouseenter", () => {
+    if (!video.paused) {
+      playButton.classList.remove("hidden");
+    }
+  });
+
+  container.addEventListener("mouseleave", () => {
+    playButton.classList.add("hidden");
+  });
+
+  updateButtonState();
 });
 
 

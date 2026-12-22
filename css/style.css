@@ -67,7 +67,9 @@
 
 .play-button {
   position: absolute;
-  inset: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 
   display: flex;
   align-items: center;
@@ -75,11 +77,16 @@
 
   border: none;
   background: transparent;
+  border-radius: 20px;
   cursor: pointer;
 }
 
 .play-button svg {
-  opacity: 0.9;
+  width: 90px;
+  height: 90px;
+  fill: white;
+  stroke: white;
+  opacity: 0.95;
 }
 
 .hidden {

@@ -26,6 +26,8 @@ document.querySelectorAll(".loop-video").forEach(container => {
   video.addEventListener("click", toggleVideo);
   playButton.addEventListener("click", toggleVideo);
   pauseButton.addEventListener("click", toggleVideo);
+  video.addEventListener("play", updateButtonState);
+  video.addEventListener("pause", updateButtonState);
 
   container.addEventListener("mouseenter", () => {
     if (!video.paused) {

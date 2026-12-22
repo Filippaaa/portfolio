@@ -55,6 +55,8 @@
 .loop-video {
   position: relative;
   margin-bottom: 1rem;
+  border-radius: 4px;
+  overflow: hidden;
 }
 
 .loop-video video {
@@ -62,6 +64,7 @@
   width: 100%;
   margin-bottom: 1rem;
   border: 1px solid #f3f4f6;
+  border-radius: 4px;
   cursor: pointer;
 }
 
@@ -202,20 +205,21 @@ body {
 ========================= */
 
 p {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   margin: 0;
 }
 
 span {
-  font-size: 14px;
+  font-size: 16px;
   color: black;
 }
 
 .section-title {
   color: black;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
+  margin-bottom: 8px
 }
 
 .underline {
@@ -365,7 +369,7 @@ code {
 }
 
 .info-row h5 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 

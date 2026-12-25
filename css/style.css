@@ -228,6 +228,9 @@ span {
 .rounded-underline {
   text-decoration: none;
   position: relative;
+  display: inline-block;
+  width: fit-content;
+  line-height: 1;
 }
 
 .rounded-underline::after {
@@ -235,7 +238,7 @@ span {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -2px;
+  top: 1.1em;
   height: 1px;
   background: currentColor;
   border-radius: 1px;

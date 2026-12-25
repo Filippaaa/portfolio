@@ -428,6 +428,10 @@ code {
   display: block;
 }
 
+.mt-4.mb-2 > a > div {
+  align-items: center;
+}
+
 .space-y-2 > a:hover,
 .mt-4.mb-2 > a:hover {
   background-color: #f3f4f6;

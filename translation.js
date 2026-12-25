@@ -48,12 +48,12 @@ const translation = {
         "zurich": "Zürich",
         "switzerland": "Schweiz",
         "last-updated": "Zuletzt aktualisiert",
-        "last-updated-date": "22. Dezember 2026",
-        "about-first-line": "Ich studiere derzeit meinen Bachelor in Informatik an der ETH Zürich.",
-        "about-second-line": "Ich interessiere mich für Technologie und Forschung. Ich liebe es, an Projekten zu arbeiten und neue Technologien zu erlernen.",
-        "about-third-line": "Ich mag ehrgeizige Menschen, die begeistert von dem sind, was sie aufbauen.",
-        "you-can-reach-me-via": "Du kannst mich erreichen unter",
-        "or-elsewhere": ", oder anderswo:"
+        "last-updated-date": "29. November 2026",
+        "about-first-line": "Aktuell absolviere ich meinen Bachelor in Informatik an der ETH Zürich.",
+        "about-second-line": "Ich interessiere mich für Technologie sowie Forschung. Ich habe Freude daran, Software zu entwickeln und neue Technologien zu erlernen.",
+        "about-third-line": "Mich inspirieren Menschen, die sich für das begeistern, was sie tun.",
+        "you-can-reach-me-via": "Du erreichst mich per E-Mail ",
+        "or-elsewhere": ", oder findest mich auch auf "
     },
     sv: {
         "fastily-about": "En iOS-app som låter användare spåra sina fasterdagar och få insikter om deras fastvanor.",

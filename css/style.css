@@ -416,14 +416,20 @@ code {
 
 
 
-.space-y-2 > a {
+.space-y-2 > a,
+.mt-4.mb-2 > a {
   padding: 8px;
   margin: 0 -8px;
   border-radius: 4px;
   transition: background-color 0.2s;
 }
 
-.space-y-2 > a:hover {
+.mt-4.mb-2 > a {
+  display: block;
+}
+
+.space-y-2 > a:hover,
+.mt-4.mb-2 > a:hover {
   background-color: #f3f4f6;
 }
 

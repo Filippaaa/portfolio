@@ -417,8 +417,8 @@ code {
 
 
 .space-y-2 > a {
-  padding: 8px 12px;
-  margin: 0 -12px;
+  padding: 8px;
+  margin: 0 -8px;
   border-radius: 4px;
   transition: background-color 0.2s;
 }
